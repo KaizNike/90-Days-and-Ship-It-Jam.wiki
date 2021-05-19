@@ -9,6 +9,8 @@
 **Buildings**: Housing, Culture Center, Military
 **Map**: Greater Meditteranean
 **Model Features**: Per nation colors, per nation patterns
+## Shaders
+**Environment**: Clouds, Water
 ## Programming
 **Scoring**: Culture, Victor, Humanity, Development
-**Game Features**: Group Selection, Group movement, minimap, building placement
+**Game Features**: Group Selection, Group movement, minimap, building placement, Time progression
