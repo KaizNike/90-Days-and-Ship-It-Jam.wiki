@@ -9,6 +9,7 @@
 **Buildings**: Housing, Culture Center, Military
 **Map**: Greater Meditteranean
 **Model Features**: Per nation colors, per nation patterns
+**Resources**: Iron, Trees
 ## Shaders
 **Environment**: Clouds, Water
 ## Programming
