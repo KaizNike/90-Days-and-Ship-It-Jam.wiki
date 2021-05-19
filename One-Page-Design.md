@@ -13,4 +13,4 @@
 **Environment**: Clouds, Water
 ## Programming
 **Scoring**: Culture, Victor, Humanity, Development
-**Game Features**: Group Selection, Group movement, minimap, building placement, Time progression
+**Game Features**: Group Selection, Group movement, minimap, building placement, Time progression, Score sheet
